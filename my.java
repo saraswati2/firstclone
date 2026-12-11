@@ -7,8 +7,6 @@ s=s.replace('a','I');
 
 System.out.println(new String("ABC"));
 
-
 }
-
 
 }	
